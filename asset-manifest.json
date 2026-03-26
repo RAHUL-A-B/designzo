@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/designzo/static/css/main.de036eac.css",
+    "main.js": "/designzo/static/js/main.fdba8004.js",
+    "index.html": "/designzo/index.html",
+    "main.de036eac.css.map": "/designzo/static/css/main.de036eac.css.map",
+    "main.fdba8004.js.map": "/designzo/static/js/main.fdba8004.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.de036eac.css",
+    "static/js/main.fdba8004.js"
+  ]
+}
