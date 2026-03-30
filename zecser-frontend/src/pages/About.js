@@ -39,7 +39,7 @@ export default function About() {
               </p>
             </div>
             <div className="about-visual">
-              <img src="/images/about-company.png" alt="Designzo office" />
+              <img src={`${process.env.PUBLIC_URL}/images/about-company.png`} alt="Designzo office" />
               <div className="about-visual-overlay">
                 <div className="big-num">8+</div>
                 <div style={{ fontSize: '1.1rem', marginBottom: '2rem' }}>Years of Excellence</div>

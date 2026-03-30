@@ -1,18 +1,18 @@
 const itServices = [
   {
-    img: '/images/web-development.png',
+    img: `${process.env.PUBLIC_URL}/images/web-development.png`,
     title: 'Web Development',
     desc: 'We build fast, scalable, and beautiful web applications using modern frameworks.',
     features: ['React / Next.js frontends', 'Django / Node.js backends', 'E-commerce solutions', 'CMS development'],
   },
   {
-    img: '/images/app-development.png',
+    img: `${process.env.PUBLIC_URL}/images/app-development.png`,
     title: 'App Development',
     desc: 'Native and cross-platform mobile apps that deliver exceptional user experiences.',
     features: ['iOS & Android apps', 'React Native / Flutter', 'App Store deployment', 'Maintenance & support'],
   },
   {
-    img: '/images/api-services.png',
+    img: `${process.env.PUBLIC_URL}/images/api-services.png`,
     title: 'API Services',
     desc: 'Robust, secure, and well-documented APIs that power your digital ecosystem.',
     features: ['RESTful API design', 'GraphQL APIs', 'Third-party integrations', 'API documentation'],
@@ -21,19 +21,19 @@ const itServices = [
 
 const bizServices = [
   {
-    img: '/images/business-consulting.png',
+    img: `${process.env.PUBLIC_URL}/images/business-consulting.png`,
     title: 'Business Consulting',
     desc: 'Strategic guidance to optimize operations and accelerate business growth.',
     features: ['Process optimization', 'Digital strategy', 'Market analysis', 'Growth planning'],
   },
   {
-    img: '/images/training-workshop.png',
+    img: `${process.env.PUBLIC_URL}/images/training-workshop.png`,
     title: 'Technical Training',
     desc: 'Comprehensive training programs to upskill your team with the latest technologies.',
     features: ['Custom curriculum', 'Hands-on workshops', 'Online & in-person', 'Certification prep'],
   },
   {
-    img: '/images/about-company.png',
+    img: `${process.env.PUBLIC_URL}/images/about-company.png`,
     title: 'Workforce Solutions',
     desc: 'End-to-end talent acquisition and workforce management for your organization.',
     features: ['Talent sourcing', 'Staff augmentation', 'HR consulting', 'Onboarding support'],

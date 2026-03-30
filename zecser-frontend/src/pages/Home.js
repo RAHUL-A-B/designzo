@@ -2,11 +2,11 @@ import { Link } from 'react-router-dom';
 import Logo from '../components/Logo';
 
 const services = [
-  { img: '/images/web-development.png', title: 'Web Development', desc: 'Modern, responsive websites and web applications built with cutting-edge technologies.' },
-  { img: '/images/app-development.png', title: 'App Development', desc: 'Native and cross-platform mobile applications for iOS and Android.' },
-  { img: '/images/api-services.png', title: 'API Services', desc: 'Robust RESTful APIs and microservices architecture for seamless integrations.' },
-  { img: '/images/business-consulting.png', title: 'Business Consulting', desc: 'Strategic guidance to optimize your business processes and drive growth.' },
-  { img: '/images/training-workshop.png', title: 'Technical Training', desc: 'Comprehensive training programs to upskill your team with the latest technologies.' },
+  { img: `${process.env.PUBLIC_URL}/images/web-development.png`, title: 'Web Development', desc: 'Modern, responsive websites and web applications built with cutting-edge technologies.' },
+  { img: `${process.env.PUBLIC_URL}/images/app-development.png`, title: 'App Development', desc: 'Native and cross-platform mobile applications for iOS and Android.' },
+  { img: `${process.env.PUBLIC_URL}/images/api-services.png`, title: 'API Services', desc: 'Robust RESTful APIs and microservices architecture for seamless integrations.' },
+  { img: `${process.env.PUBLIC_URL}/images/business-consulting.png`, title: 'Business Consulting', desc: 'Strategic guidance to optimize your business processes and drive growth.' },
+  { img: `${process.env.PUBLIC_URL}/images/training-workshop.png`, title: 'Technical Training', desc: 'Comprehensive training programs to upskill your team with the latest technologies.' },
 ];
 
 const testimonials = [
@@ -20,7 +20,7 @@ export default function Home() {
     <>
       {/* Hero with background image */}
       <section className="hero hero-with-image">
-        <div className="hero-bg-image" style={{ backgroundImage: 'url(/images/hero-team.png)' }} />
+        <div className="hero-bg-image" style={{ backgroundImage: 'url(${process.env.PUBLIC_URL}/images/hero-team.png)' }} />
         <div className="hero-overlay" />
         <div style={{ position: 'relative', zIndex: 2 }}>
           <div className="hero-badge">🚀 Trusted by 50+ Companies Worldwide</div>
@@ -103,7 +103,7 @@ export default function Home() {
         <div className="container">
           <div className="about-preview">
             <div className="about-preview-image">
-              <img src="/images/about-company.png" alt="Our creative office space" loading="lazy" />
+              <img src={`${process.env.PUBLIC_URL}/images/about-company.png`} alt="Our creative office space" loading="lazy" />
             </div>
             <div className="about-preview-content">
               <span className="section-tag">About Designzo</span>
