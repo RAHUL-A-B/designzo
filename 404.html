@@ -2,13 +2,16 @@
 <html>
   <head>
     <script>
-      var path = location.pathname.replace('/designzo', '');
+      var repo = '/designzo';
+
+      var path = location.pathname.replace(repo, '');
+
       var search = location.search
         .replace(/&/g, '~and~')
         .replace(/^\?/, '?q=');
 
       location.replace(
-        '/designzo/?p=' + path + search + location.hash
+        repo + '/?p=' + path + search + location.hash
       );
     </script>
   </head>
