@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/designzo/static/css/main.de036eac.css",
-    "main.js": "/designzo/static/js/main.ad69f55a.js",
+    "main.js": "/designzo/static/js/main.77119e2f.js",
     "index.html": "/designzo/index.html",
     "main.de036eac.css.map": "/designzo/static/css/main.de036eac.css.map",
-    "main.ad69f55a.js.map": "/designzo/static/js/main.ad69f55a.js.map"
+    "main.77119e2f.js.map": "/designzo/static/js/main.77119e2f.js.map"
   },
   "entrypoints": [
     "static/css/main.de036eac.css",
-    "static/js/main.ad69f55a.js"
+    "static/js/main.77119e2f.js"
   ]
 }
